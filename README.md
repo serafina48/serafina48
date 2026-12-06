@@ -12,7 +12,7 @@
 ### 🚀 About Me
 
 💻 Aspiring IT Specialist | 🔐 Cybersecurity &amp; AI Student   
-Hands-on homelabs • Self-study • IT troubleshooting • Networking • Cybersecurity fundamentals Building practical skills through independent learning, hands-on projects, and cybersecurity education. Documenting my journey as I grow in IT, explore new technologies, and develop real-world technical experience.
+Hands-on homelabs • Self-study • IT Analyst • IAM Analyst • Cybersecurity fundamentals Building practical skills through independent learning, hands-on projects, and cybersecurity education. Documenting my journey as I grow in IT, explore new technologies, and develop real-world technical experience.
 
 ### 🛠️ Tech Stack
 
